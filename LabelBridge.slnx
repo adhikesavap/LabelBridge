@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LabelBridge.Agent/LabelBridge.Agent.csproj" />
+    <Project Path="src/LabelBridge.Cli/LabelBridge.Cli.csproj" />
+    <Project Path="src/LabelBridge.Core/LabelBridge.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LabelBridge.Tests/LabelBridge.Tests.csproj" />
+  </Folder>
+</Solution>

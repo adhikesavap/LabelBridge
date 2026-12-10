@@ -1,0 +1,9 @@
+﻿{
+  "name": "tote-2.25x1.25",
+  "size": { "widthInches": 2.25, "heightInches": 1.25, "dpi": 203 },
+  "elements": [
+    { "type": "text", "x": 10, "y": 8,  "text": "{title}", "fontFamily": "Courier New", "fontSizePt": 8, "bold": true },
+    { "type": "text", "x": 10, "y": 32, "text": "Lot {lot}", "fontFamily": "Courier New", "fontSizePt": 7 },
+    { "type": "barcode", "x": 10, "y": 62, "data": "{code}", "heightDots": 110, "moduleWidthDots": 2, "humanReadable": true }
+  ]
+}

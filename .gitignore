@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# secrets and runtime output - never commit
+*.secret
+agent.secret
+claims/
+out/
+job.json
+preview.png
+.env

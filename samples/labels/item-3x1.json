@@ -1,0 +1,9 @@
+﻿{
+  "name": "item-3x1",
+  "size": { "widthInches": 3, "heightInches": 1, "dpi": 203 },
+  "elements": [
+    { "type": "text", "x": 12, "y": 8,  "text": "{title}", "fontFamily": "Courier New", "fontSizePt": 9, "bold": true },
+    { "type": "text", "x": 12, "y": 34, "text": "{line2}", "fontFamily": "Courier New", "fontSizePt": 7 },
+    { "type": "barcode", "x": 12, "y": 64, "data": "{code}", "heightDots": 90, "moduleWidthDots": 2, "humanReadable": true }
+  ]
+}
